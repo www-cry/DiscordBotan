@@ -21,7 +21,8 @@ class help_bot(commands.Cog):
     async def help_TR(self, context):
         helpCog = self.bot.get_cog('help_bot')
         musicCog = self.bot.get_cog('ComBot')
-        commands = helpCog.get_commands() + musicCog.get_commands()
+        opGGCog = self.bot.get_cog('Op_GG_Cog')
+        commands = helpCog.get_commands() + musicCog.get_commands() + opGGCog.get_commands()
 
         commandsDesc = ""
 
