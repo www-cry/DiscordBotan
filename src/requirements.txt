@@ -1,0 +1,7 @@
+discord.py == 2.7.1
+python-dotenv == 1.2.4
+PyNaCl == 1.6.2
+urllib3
+yt_dlp
+opgg.py == 3.1.0
+davey == 0.1.7
