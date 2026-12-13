@@ -24,11 +24,13 @@ A multi-cog discord bot build with discord.py including such functions as:
 3) Go to applications
 
 4) Create an app
+
 ![](ForReadMeSShots/AppCreation.png)
 
 5) In "The bot" section put the checks for privileges
 
 6) in the rights for the bot set up the administrator and reset the token, save it for later
+
 ![](ForReadMeSShots/Rights.png)
 
 7) In the installation section get the link and enter it in the browser
