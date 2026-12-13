@@ -17,6 +17,7 @@ A multi-cog discord bot build with discord.py including such functions as:
 ## To create your own bot:
 
 1) Go to the https://discord.com/developers/home
+
 ![](ForReadMeSShots/DiscordDev.png)
 
 2) Authorise there
@@ -37,7 +38,7 @@ A multi-cog discord bot build with discord.py including such functions as:
 
 8) after you go to the discord and select on which server does the bot go
 
-Fact_Check: "After installing the bot with it's role shift the bot's role above everyone else to prevent someone from getting the unwanted rights"
+Fact_Check: >[After installing the bot with it's role shift the bot's role above everyone else to prevent someone from getting the unwanted rights]
 
 # Now to installing
 
@@ -81,3 +82,33 @@ A little thing to mention: if yt-dlp fails retry to download it via yt-dlp[defau
 14) rename .env.example to .env and assign discordToken to ur token from step 9
 
 15) run the main.py
+
+
+# Installing the FFMPEG / Deno (MANDATORY FOR BOT WORKING)
+
+Windows installer:
+irm https://deno.land/install.ps1 | iex
+MacOS & Linux:
+curl -fsSL https://deno.land/install.sh | sh
+
+https://www.gyan.dev/ffmpeg/builds/ffmpeg-git-full.7z
+
+once installed push them both to the environmental variables in PATH
+
+ ![Open the editor](ForReadMeSShots/EnvVar1.png)
+
+ ![Get to path](ForReadMeSShots/EnvVar2.png)
+
+ ![And add them](ForReadMeSShots/EnvVar3.png)
+
+
+ # General list of what was used:
+
+ - [opgg.py](https://pypi.org/project/opgg.py/)
+ - [discord.py](https://pypi.org/project/discord.py/)
+ - [ffmpeg](https://www.gyan.dev/ffmpeg/builds/ffmpeg-git-full.7z)
+ - [deno](https://deno.com/)
+ - [davey](https://pypi.org/project/davey/)
+ - [yt-dlp](https://pypi.org/project/yt-dlp/)
+ - [urllib3](https://pypi.org/project/urllib3/)
+ - [PyNaCl](https://pypi.org/project/PyNaCl/)
