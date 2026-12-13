@@ -4,21 +4,21 @@ A multi-cog discord bot build with discord.py including such functions as:
 
 ## Music player
 
-![🎶🎵](ForReadMeSShots/MusicPart.png)
+![🎶🎵](src/ForReadMeSShots/MusicPart.png)
 
 ## Automod
 
-![👮‍♂️](ForReadMeSShots/AutomodExample.png)
+![👮‍♂️](src/ForReadMeSShots/AutomodExample.png)
 
 ## OpGg checking for league of legends
 
-![🅾🅿](ForReadMeSShots/OPGGCheck.png)
+![🅾🅿](src/ForReadMeSShots/OPGGCheck.png)
 
 ## To create your own bot:
 
 1) Go to the https://discord.com/developers/home
 
-![](ForReadMeSShots/DiscordDev.png)
+![](src/ForReadMeSShots/DiscordDev.png)
 
 2) Authorise there
 
@@ -26,13 +26,13 @@ A multi-cog discord bot build with discord.py including such functions as:
 
 4) Create an app
 
-![](ForReadMeSShots/AppCreation.png)
+![](src/ForReadMeSShots/AppCreation.png)
 
 5) In "The bot" section put the checks for privileges
 
 6) in the rights for the bot set up the administrator and reset the token, save it for later
 
-![](ForReadMeSShots/Rights.png)
+![](src/ForReadMeSShots/Rights.png)
 
 7) In the installation section get the link and enter it in the browser
 
@@ -95,11 +95,11 @@ https://www.gyan.dev/ffmpeg/builds/ffmpeg-git-full.7z
 
 once installed push them both to the environmental variables in PATH
 
- ![Open the editor](ForReadMeSShots/EnvVar1.png)
+ ![Open the editor](src/ForReadMeSShots/EnvVar1.png)
 
- ![Get to path](ForReadMeSShots/EnvVar2.png)
+ ![Get to path](src/ForReadMeSShots/EnvVar2.png)
 
- ![And add them](ForReadMeSShots/EnvVar3.png)
+ ![And add them](src/ForReadMeSShots/EnvVar3.png)
 
 
  # General list of what was used:
